@@ -9,7 +9,7 @@ namespace Samverket.Entitetslager.Models
     public enum MedlemsNivå
     {
         Fast,
-        Flex,
+        Flex, //Drop in?
         Företag
     }
 }

@@ -1,16 +1,13 @@
-﻿<Window x:Class="Samverket.Presentation.MainWindow"
+﻿<Window x:Class="Samverket.Presentation.HuvudMeny"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Samverket.Presentation"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="HuvudMeny" Height="450" Width="800">
     <Grid>
-        <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="73*"/>
-            <ColumnDefinition Width="727*"/>
-        </Grid.ColumnDefinitions>
+        <TextBlock x:Name="tbhHello" Text="Välkommen till Samverket!" HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="24" Margin="0,20,0,0"/>
 
     </Grid>
 </Window>

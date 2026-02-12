@@ -16,7 +16,7 @@ namespace Samverket.Entitetslager.Models
 
         public string Telefonnummer { get; set; }
 
-        public MedlemsNiva MedlemsNiva { get; set; }
+        public MedlemsNivå MedlemsNivå { get; set; }
 
         public BetalStatus BetalStatus { get; set; }
 

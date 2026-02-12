@@ -10,10 +10,10 @@ namespace Samverket.Entitetslager.Models
     {
         public int PersonalId { get; set; }
 
-        public string Anvandarnamn { get; set; }
+        public string AnvändarNamn { get; set; }
 
         public PersonalRoll Roll { get; set; }
 
-        public string Losenord { get; set; }
+        public string Lösenord { get; set; }
     }
 }

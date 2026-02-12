@@ -9,7 +9,7 @@ namespace Samverket.Entitetslager.Models
     public enum ResursStatus
     {
         Ledig,
-        upptagen,
+        Upptagen,
         Underhåll
     }
 }
